@@ -1,0 +1,50 @@
+.header {
+    background-color: rgb(195, 245, 195);
+    max-width: 50%;
+    margin: 10px auto;
+    padding: 10px;
+    color: rgba(47, 47, 70, 0.664);
+    text-align: center;
+    border-radius: 8px;
+}
+
+.bodyKonvektor {
+    background-color: yellow;
+    max-width: 50%;
+    margin: 10px auto;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+input, select {
+    background-color: rgb(233, 232, 236);
+    padding: 5px;
+    border-radius: 4px;
+}
+
+#zuckerInMg {
+    color: red;
+    font-family: 'Lucida Sans', Geneva, Verdana, sans-serif;
+    font-size: 16px;
+}
+
+button {
+    cursor: pointer;
+    border-radius: 5px;
+    background-color: rgb(210, 226, 226);
+    padding: 5px 10px;
+}
+
+.ergebnis {
+    background-color: lightblue;
+    max-width: 50%;
+    margin: 10px auto;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.ergebnis p {
+    background-color: rgb(223, 186, 186);
+    padding: 8px;
+    border-radius: 5px;
+}
